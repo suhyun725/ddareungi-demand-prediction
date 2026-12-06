@@ -1,0 +1,15 @@
+# 원본 대여이력 CSV (월 300~750MB, GitHub 100MB 제한 초과) - 직접 내려받아 raw_data/에 두세요
+raw_data/
+서울특별시 공공자전거 대여이력 정보_*.csv
+hourly/
+*.zip
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

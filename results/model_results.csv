@@ -1,0 +1,4 @@
+﻿모델,R2,RMSE,MAE
+Linear Regression,0.289,2581.93,1889.469
+Random Forest,0.852,1175.785,671.243
+Gradient Boosting,0.85,1187.168,879.272
