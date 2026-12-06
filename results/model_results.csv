@@ -1,4 +1,6 @@
-﻿모델,R2,RMSE,MAE
-Linear Regression,0.289,2581.93,1889.469
-Random Forest,0.852,1175.785,671.243
-Gradient Boosting,0.85,1187.168,879.272
+﻿모델,학습R2,R2,RMSE,MAE
+Naive (지난주 같은 시각),,0.734,1578.001,907.021
+Linear Regression,0.405,0.289,2581.93,1889.469
+Linear Regression (원-핫),0.779,0.815,1318.057,983.687
+Random Forest,0.993,0.852,1175.785,671.243
+Gradient Boosting,0.956,0.85,1187.168,879.272
